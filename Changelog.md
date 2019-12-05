@@ -1,12 +1,16 @@
 # 1.2.0.0
 
-## Auto-Updating
+## Export Active Mods to Zip
 
-DivinityModManager can now auto-update. This is a little bit experimental, but it should hopefully facilitate an easier time with updating. Updates can also be checked in the new Help menu (Help -> Check for Updates).
+The mods in your active order can be package and exported to a zip file of your choosing (File -> Export Active Mods, or use the shortcut buttons). This will also export editor mods to a .pak file for the zip.
 
 ## Mod Updater Panel
 
 If the DOS2 Steam Workshop folder is found (or set), the mod manager will check the current paks within that folder with your paks in your mods folder. Pending updates will display on the updater button, and you can click on it to open the new update panel, for automatically copying in new updates.
+
+## Auto-Updating
+
+DivinityModManager can now auto-update. This is a little bit experimental, but it should hopefully facilitate an easier time with updating. Updates can also be checked in the new Help menu (Help -> Check for Updates).
 
 ## Automatic Pathways
 
@@ -17,6 +21,14 @@ The app will now try and determine the location of the game data, executable, an
 ### Refresh
 
 Refreshes the UI, reloading all mods, profiles, load orders, and workshop updates.
+
+### Export
+
+* Export Active Mods
+Automatically names the zip using your load order name + current date, and saves the zip to the Export folder, where the DivinityModManager is located.
+
+* Export Active Mods As...
+Lets you choose a name/location to save the zip file.
 
 ### Shortcuts
 
