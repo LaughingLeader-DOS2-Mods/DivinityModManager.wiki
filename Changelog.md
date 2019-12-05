@@ -1,3 +1,10 @@
+# 1.2.0.1
+
+* Fixed crashing when opening the preferences or about window a second time.
+* Fixed mod updates not populating the list.
+* Fixed exported zip archives having a bad header.
+* The About Window can now be closed with the same keybind that opens it (F1).
+
 # 1.2.0.0
 
 ## Export Active Mods to Zip
