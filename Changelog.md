@@ -11,13 +11,13 @@
 
 The mods in your active order can be package and exported to a zip file of your choosing (File -> Export Active Mods, or use the shortcut buttons). This will also export editor mods to a .pak file for the zip.
 
-![Exporting Active Mods to a Zip](https://giant.gfycat.com/FearlessSpiritedGerenuk.gif)
+[![Exporting Active Mods to a Zip](https://giant.gfycat.com/FearlessSpiritedGerenuk.gif)](https://gfycat.com/fearlessspiritedgerenuk)
 
 ## Mod Updater Panel
 
 If the DOS2 Steam Workshop folder is found (or set), the mod manager will check the current paks within that folder with your paks in your mods folder. Pending updates will display on the updater button, and you can click on it to open the new update panel, for automatically copying in new updates.
 
-![Updating Workshop Mods](https://giant.gfycat.com/CreamyBasicIndianrockpython.gif)
+[![Updating Workshop Mods](https://giant.gfycat.com/CreamyBasicIndianrockpython.gif)](https://gfycat.com/creamybasicindianrockpython)
 
 ## Auto-Updating
 
