@@ -5,6 +5,7 @@
 * Refreshing is now done asynchronously.
 
 ## Filters
+
 Both active and inactive mod lists can now be filtered. Filters search by the mod's name by default, but any property can be filtered using @ symbols. For example:
 ```
 @Author Odin @Mode GM
@@ -15,6 +16,8 @@ Values you want to search for with spaces should be wrapped in quotes:
 ```
 @Name "Definitive Edition" @Mode "Arena"
 ```
+
+[![Filtering](https://giant.gfycat.com/TornColdHoverfly.gif)](https://gfycat.com/TornColdHoverfly)
 
 # 1.2.0.1
 
