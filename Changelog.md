@@ -1,3 +1,21 @@
+# 1.3.0.0
+* Added new dark/light theme support (Settings -> Toggle Dark/Light Mode).
+* Added a new app icon.
+* The mod list and tooltip now display a mod's type (Addon, Adventure) and target modes (Story, GM, Arena).
+* Refreshing is now done asynchronously.
+
+## Filters
+Both active and inactive mod lists can now be filtered. Filters search by the mod's name by default, but any property can be filtered using @ symbols. For example:
+```
+@Author Odin @Mode GM
+```
+This would filter mods that contain "Odin" for the author, and have GM mode as a target.
+
+Values you want to search for with spaces should be wrapped in quotes:
+```
+@Name "Definitive Edition" @Mode "Arena"
+```
+
 # 1.2.0.1
 
 * Fixed crashing when opening the preferences or about window a second time.
