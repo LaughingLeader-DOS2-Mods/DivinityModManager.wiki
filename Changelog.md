@@ -1,3 +1,9 @@
+# 1.3.1.0
+
+* Tweaked button colors for better dark/light theme readability.
+* The mod grids will auto-size the name column upon load/refreshing.
+* GoG DOS2 installation pathways should now be detected (needs testing!).
+
 # 1.3.0.1
 
 * Tweaked the Updates button for better dark/light theme readability.
