@@ -1,4 +1,9 @@
+# 1.3.0.1
+
+* Tweaked the Updates button for better dark/light theme readability.
+
 # 1.3.0.0
+
 * Added new dark/light theme support (Settings -> Toggle Dark/Light Mode).
 * Added a new app icon.
 * The mod list and tooltip now display a mod's type (Addon, Adventure) and target modes (Story, GM, Arena).
