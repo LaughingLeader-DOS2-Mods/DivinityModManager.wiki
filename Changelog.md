@@ -1,3 +1,7 @@
+# 1.3.1.1
+
+* Quick fix for layout event handlers not disposing properly (error occured in 1.3.1.0 when closing the update view).
+
 # 1.3.1.0
 
 * Tweaked button colors for better dark/light theme readability.
