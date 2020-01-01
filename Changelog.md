@@ -1,16 +1,14 @@
 # 1.3.2.0
 
-### Added two new options for importing load orders:
+Added two new ways to import load orders:
 
-##### File -> Import Mod Order From Save (CTRL + O)
-
+### File -> Import Mod Order From Save (CTRL + O)
 Imports the active mod order from save files. TODO: Display missing mods.
 
-##### File -> Import Mod Order From File (CTRL + Shift + O)
-
+### File -> Import Mod Order From File (CTRL + Shift + O)
 Imports mod orders from json files.
 
-### Misc
+## Misc
 
 * Drag & drop functionality no longer activates on empty space.
 * Added error handlers when attempting to copy workshop mods, in case a file may be locked (i.e. by the game or Divinity Engine 2).
