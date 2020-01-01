@@ -2,11 +2,11 @@
 
 Added two new ways to import load orders:
 
-### File -> Import Mod Order From Save (CTRL + O)
-Imports the active mod order from save files. TODO: Display missing mods.
+* File -> Import Mod Order From Save (CTRL + O)
+  * Imports the active mod order from save files. TODO: Display missing mods.
 
-### File -> Import Mod Order From File (CTRL + Shift + O)
-Imports mod orders from json files.
+* File -> Import Mod Order From File (CTRL + Shift + O)
+  * Imports mod orders from json files.
 
 ## Misc
 
