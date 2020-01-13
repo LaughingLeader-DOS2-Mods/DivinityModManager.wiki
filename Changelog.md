@@ -1,3 +1,11 @@
+# 1.4.1.0
+
+## Fixes
+
+* Disabled searching in the load order box, so orders can be renamed.
+* Fixed the last row of the settings window overlapping with the one above it.
+* Adding & renaming load orders now properly updates the LastOrder value in the settings.
+
 # 1.4.0.0
 
 1.4.0.0 has a few fixes and additional quality-of-life changes.
