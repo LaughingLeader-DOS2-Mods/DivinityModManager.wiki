@@ -1,3 +1,41 @@
+# 1.4.0.0
+
+1.4.0.0 has a few fixes and additional quality-of-life changes.
+
+## Fixes
+
+* Mods that have multiple meta files will now load their data properly.
+  * If a mod has multiple meta files from various mods (for overriding possibly), the meta file matching the file name will be used.
+* The message box shown when exporting your order to zip is now correctly styled for light/dark modes.
+
+## New Features
+
+### Edit -> Show File Names for Mods / Show Display Names for Mods
+
+This swaps mod names between their file names and display names, making it easier to see what a mod's file name is.
+
+### Mod Context Menu Items
+
+Right clicking a mod name shows 2 new options:
+
+![https://i.imgur.com/I4E9jVC.gif](https://i.imgur.com/I4E9jVC.gif)
+
+#### Open in File Explorer
+
+This opens a file explorer window with the mod selected.
+
+#### Show File Name / Show Mod Display Name
+
+This is the same functionality as the new edit menu option above, but instead it works on currently selected mods.
+
+### Right Click Menu Items for Shortcut Buttons
+
+The game shortcut, steam workshop folder, and mods folder shortcuts now all have a new option (Copy Path to Clipboard):
+
+![https://i.imgur.com/0MOhPd4.png](https://i.imgur.com/0MOhPd4.png)
+
+Additionally the game shortcut has an option to open the folder (Open Game Folder).
+
 # 1.3.2.0
 
 Added two new ways to import load orders:
