@@ -2,6 +2,8 @@
 
 1.4.0.0 has a few fixes and additional quality-of-life changes.
 
+Thanks for all the feedback/support!
+
 ## Fixes
 
 * Mods that have multiple meta files will now load their data properly.
