@@ -1,3 +1,18 @@
+# 1.4.2.0
+
+## Fixes
+
+* Fixed crashing when DOS2 is located on an external drive.
+* Added more error handling for funky data.
+* The last row overlapping in the preferences window should now _truly_ be fixed.
+* If DOS2 has never been run (and the Larian folder does not exist), the mod manager will now skip trying to load mods/etc instead of getting stuck in the loading progress.
+
+## New Features
+
+* A log can be always created if a file named "debug" exists next to the exe, regardless of settings. Useful for providing me debug logs if you have issues!
+* Mods can now be filtered by file name using `@File`.
+
+
 # 1.4.1.0
 
 ## Fixes
