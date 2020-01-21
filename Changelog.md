@@ -1,4 +1,26 @@
+# 1.4.3.0
+
+## New Features
+
+* Missing mods in a load order are now displayed. Useful when importing a load order from a save.
+* New right click context menu for the order dropdown: Open in File Explorer, Copy Path to Clipboard, and Delete Order.
+* Workshop mod updates now have a right click context menu for "Open in File Explorer" and "Copy Path to Clipboard".
+* Classic mods are now highlighted in red, and ignored when checking for updates in the workshop folder.
+  * Mod tooltips now display the game version (Definitive Edition or Classic).
+
+## Fixes
+
+* meta.lsx files are now safely escaped, for situations where descriptions may have bad values (some Larian mods have a `<br><br>` in the description that breaks xml parsing).
+* Update checks are now delayed until the initial loading process is done.
+* Saving the "Current" order now just writes it to modsettings.lsx, instead of generating a ProfileName_Current.json file (use "Save As..." or add a new order if you want to save Current externally).
+* Load orders now store their filepath, so saving them again uses the original file instead of generating one based on their name.
+
 # 1.4.2.0
+
+## New Features
+
+* A log can be always created if a file named "debug" exists next to the exe, regardless of settings. Useful for providing me debug logs if you have issues!
+* Mods can now be filtered by file name using `@File`.
 
 ## Fixes
 
@@ -6,12 +28,6 @@
 * Added more error handling for funky data.
 * The last row overlapping in the preferences window should now _truly_ be fixed.
 * If DOS2 has never been run (and the Larian folder does not exist), the mod manager will now skip trying to load mods/etc instead of getting stuck in the loading progress.
-
-## New Features
-
-* A log can be always created if a file named "debug" exists next to the exe, regardless of settings. Useful for providing me debug logs if you have issues!
-* Mods can now be filtered by file name using `@File`.
-
 
 # 1.4.1.0
 
