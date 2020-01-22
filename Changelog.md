@@ -1,4 +1,4 @@
-# 1.4.3.0
+# 1.5.0.0
 
 ## New Features
 
@@ -7,6 +7,25 @@
 * Workshop mod updates now have a right click context menu for "Open in File Explorer" and "Copy Path to Clipboard".
 * Classic mods are now highlighted in red, and ignored when checking for updates in the workshop folder.
   * Mod tooltips now display the game version (Definitive Edition or Classic).
+* Osiris Extender settings can now be set/written to from the Settings window.
+
+### Osiris Extender Mod Requirement Detection
+
+The mod manager can now see if a mod requires the script extender, and if the current installed version is less than what's required.
+
+![Missing Osiris Extender Warning](https://i.imgur.com/Qrrp9LI.png)
+
+### New Tools Menu
+
+A new Tools menu has been added at the top of the program, containing the following new commands:
+
+#### Download &amp; Install the Osiris Extender...
+
+This command will download the latest Osiris Extender DXGI.dll from [the Osiris Extender repository](https://github.com/Norbyte/ositools) and place it within your bin directory, allowing an easy way to install the script extender.
+
+#### Extract Selected Mods To...
+
+This command allows you to extract selected mod paks to a specific directory. Useful if you'd like to see the inner contents of mods, for learning purposes or tweaking mods.
 
 ## Fixes
 
@@ -59,7 +78,7 @@ This swaps mod names between their file names and display names, making it easie
 
 Right clicking a mod name shows 2 new options:
 
-![https://i.imgur.com/I4E9jVC.gif](https://i.imgur.com/I4E9jVC.gif)
+![New Mod Context Menu](https://i.imgur.com/I4E9jVC.gif)
 
 #### Open in File Explorer
 
@@ -73,7 +92,7 @@ This is the same functionality as the new edit menu option above, but instead it
 
 The game shortcut, steam workshop folder, and mods folder shortcuts now all have a new option (Copy Path to Clipboard):
 
-![https://i.imgur.com/0MOhPd4.png](https://i.imgur.com/0MOhPd4.png)
+![New Shortcut Context Menus](https://i.imgur.com/0MOhPd4.png)
 
 Additionally the game shortcut has an option to open the folder (Open Game Folder).
 
