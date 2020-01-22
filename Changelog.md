@@ -15,6 +15,8 @@ The mod manager can now see if a mod requires the script extender, and if the cu
 
 ![Missing Osiris Extender Warning](https://i.imgur.com/Qrrp9LI.png)
 
+Additionally, mods that have a required extender version will display so in the description tooltip.
+
 ### New Tools Menu
 
 A new Tools menu has been added at the top of the program, containing the following new commands:
