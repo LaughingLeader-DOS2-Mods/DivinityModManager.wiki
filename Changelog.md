@@ -1,3 +1,12 @@
+# 1.5.1.0
+
+## Changes
+
+* Missing dependencies are now displayed when loading or exporting a load order.
+* The mod manager window can now be set to minimize or close when launching the game.
+* Missing mods warnings can be disabled.
+* When saving a load order, missing mods will be ignored.
+
 # 1.5.0.0
 
 ## New Features
