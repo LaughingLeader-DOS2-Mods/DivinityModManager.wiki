@@ -6,6 +6,7 @@
 * The mod manager window can now be set to minimize or close when launching the game.
 * Missing mods warnings can be disabled.
 * When saving a load order, missing mods will be ignored.
+* If a type-less file named "debug" in present next to DivinityModManager.exe, logging is automatically enabled and a log will be saved (useful for bug reporting if you have an issue).
 
 # 1.5.0.0
 
