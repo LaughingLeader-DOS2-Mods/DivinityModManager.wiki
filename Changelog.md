@@ -1,3 +1,20 @@
+# 1.5.2.0
+
+## Fixes
+
+* Fixed a crash when loading an order from a save, and then dragging a mod.
+* Small optimizations to active/inactive mod list manipulation.
+* Fixed the context menu for update items not working.
+
+## Changes
+
+* The list of missing mods is now selectable/copyable, for saving to a list somewhere if desired.
+* Classic edition workshop mods are hidden from the Updates view.
+* Right clicking profiles now has the following new options: Open Profile Folder in File Explorer, Copy Path to Clipboard.
+* Right clicking the export button now has two more commands: Copy Order to Clipboard, Export Order to List...
+* Adventure (Campaign) mods can now be selected, and each profile's active adventure mod is automatically loaded.
+* Mod tooltips now display the author.
+
 # 1.5.1.0
 
 ## Changes
