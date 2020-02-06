@@ -1,3 +1,9 @@
+# 1.5.2.1
+
+## Fixes
+
+* Fixed the exported order not reflecting the order in the mod manager.
+
 # 1.5.2.0
 
 ## Fixes
