@@ -1,3 +1,9 @@
+# 1.5.2.2
+
+## Fixes
+
+* Crash fix when removing a mod from the active order.
+
 # 1.5.2.1
 
 ## Fixes
