@@ -10,6 +10,10 @@
 * Added the ability to export the active mod order to 3 new formats: text file, tsv (tab-separated values, for spreadsheets), and json.
   * Located at File -> Export Active Mods to Text File...
 
+## Changes
+
+* The mod list skips refreshing the active mod list when changing orders if the orders exactly match (small optimization).
+
 # 1.5.2.2
 
 ## Fixes
