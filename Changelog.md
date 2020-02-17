@@ -1,3 +1,15 @@
+# 1.6.0.0
+
+## Fixes
+
+* Fix for the active order with missing mods not refreshing correctly when those mods are later found.
+  * Tweaked order loading as a result. May be slightly faster.
+
+## New Features
+
+* Added the ability to export the active mod order to 3 new formats: text file, tsv (tab-separated values, for spreadsheets), and json.
+  * Located at File -> Export Active Mods to Text File...
+
 # 1.5.2.2
 
 ## Fixes
