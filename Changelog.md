@@ -4,6 +4,9 @@
 
 * Fix for the active order with missing mods not refreshing correctly when those mods are later found.
   * Tweaked order loading as a result. May be slightly faster.
+* Crash fix when moving large selections of mods at once.
+* Fixed the order name not being visible after adding a new order.
+* Fix for Select All shortcut only selecting what's visible (also fixed moving selected items out of the list view).
 
 ## New Features
 
@@ -13,6 +16,7 @@
 ## Changes
 
 * The mod list skips refreshing the active mod list when changing orders if the orders exactly match (small optimization).
+* CTRL + D now deselected everything in the current list.
 
 # 1.5.2.2
 
