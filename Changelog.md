@@ -1,3 +1,14 @@
+# 1.6.1.0
+
+## Fixes
+
+* Fix for crash when refreshing.
+* Made sure an adventure mod is set when refreshing (should try and preserve what was picked / use the adventure mod in the profile).
+
+## Changes
+
+* The Extender Settings preferences tab now has a button for resetting values back to default.
+
 # 1.6.0.0
 
 ## Fixes
