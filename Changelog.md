@@ -6,7 +6,7 @@
   * Tweaked order loading as a result. May be slightly faster.
 * Crash fix when moving large selections of mods at once.
 * Fixed the order name not being visible after adding a new order.
-* Fix for Select All shortcut only selecting what's visible (also fixed moving selected items out of the list view).
+* Fix for Select All (CTRL + A) / Deselect All (CTRL + D) shortcut only selecting/deselecting what's visible (also fixed moving selected items out of the list view).
 
 ## New Features
 
