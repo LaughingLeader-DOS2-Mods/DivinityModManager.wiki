@@ -1,3 +1,11 @@
+# 1.6.2.0
+
+## Changes
+
+* Make some performance improvements when moving mods back and forth (no lag now when moving 100+ mods).
+* Tweaked the "Missing Extender" warning text depending on the extender flags the mod uses.
+* "Missing Extender" warnings are refreshed when you click the refresh button.
+
 # 1.6.1.0
 
 ## Fixes
