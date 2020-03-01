@@ -1,3 +1,10 @@
+# 1.6.2.1
+
+## Fixes
+
+* Fix for crashing after loading, when using mods that support the script extender, but the extender is not found.
+* Added a general exception handler for helping with error reporting.
+
 # 1.6.2.0
 
 ## Changes
