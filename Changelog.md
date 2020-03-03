@@ -1,3 +1,9 @@
+# 1.6.3.1
+
+## Fixes
+
+* Fix for mods offscreen not deselecting when doing CTRL + A then Shift + Click.
+
 # 1.6.3.0
 
 ## Fixes
