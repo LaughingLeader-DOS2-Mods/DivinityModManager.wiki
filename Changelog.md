@@ -1,3 +1,18 @@
+# 1.6.3.0
+
+## Fixes
+
+* Fix for multi-selecting items by shift + clicking when scrolling up pr down the view.
+* Filters are now maintained when refreshing.
+
+## Changes
+
+* Selections are now preserved when moving items between lists.
+* The total number of hidden mods for each side, when filtering, is displayed when a filter is set.
+* The total number of selected mods is displayed for each side.
+* The active mods list now only auto-sizes the name column if the maximum needed size is less than what it currently is.
+* Removed the Type column since this should always be "Addon" now.
+
 # 1.6.2.1
 
 ## Fixes
