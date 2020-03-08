@@ -1,3 +1,9 @@
+# 1.6.3.2
+
+## Fixes
+
+* Quick fix for missing mods not immediately displaying.
+
 # 1.6.3.1
 
 ## Fixes
