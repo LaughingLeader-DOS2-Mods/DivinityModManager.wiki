@@ -1,3 +1,9 @@
+# 1.6.3.3
+
+## Fixes
+
+* Fix for the updates view breaking after reordering mods.
+
 # 1.6.3.2
 
 ## Fixes
