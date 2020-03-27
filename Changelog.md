@@ -1,3 +1,18 @@
+# 1.7.0.0
+
+## Fixes
+
+* Fixed Shift + Click mod selecting when the list is filtered.
+* Fixed not all missing mods being displayed in the missing mods message box.
+
+## Changes
+
+* Reworked script extender warning/mod info display. If a mod requires the script extender, different icons/tooltip text is used depending on if the extender is missing, outdated, or disabled.
+* Added a warning window if the exported mod order has one or more mods that requires the script extender, but the extender isn't active.
+* Added a failsafe action to the "Download & Install the Script Extender" button if the repo link couldn't be contacted. This button will then open the url in your default internet browser.
+* If the extender is missing and a mod requires it, the Tools / Download buttons will flash.
+* Added the "DeveloperMode" config option to the Script Extender settings tab.
+
 # 1.6.3.3
 
 ## Fixes
