@@ -1,3 +1,9 @@
+# 1.7.1.0
+
+## Fixes
+
+* Fixed crashing when cycling through profiles.
+
 # 1.7.0.0
 
 ## Fixes
