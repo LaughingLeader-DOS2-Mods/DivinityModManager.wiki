@@ -1,3 +1,15 @@
+# 1.7.2.0
+
+## Changes
+
+* Added a new "Open Steam Workshop Page.." option when right clicking mods that have detected workshop folders.
+* Disabled the mod backup process when copying updates over (less file space needed).
+
+## Fixes
+
+* Fixed an issue where mod updates were moving the file instead of copying it, making their workshop folders empty until the next update (this can be remedied by re-subscribing or if the mod is updated and Steam downloads the next update).
+* Disable context menu animations, fixing the flickering that happens when the menu re-opens and generally speeding it up.
+
 # 1.7.1.0
 
 ## Fixes
