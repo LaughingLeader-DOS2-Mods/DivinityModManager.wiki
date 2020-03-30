@@ -7,7 +7,7 @@
 
 ## Fixes
 
-* Fixed an issue where mod updates were moving the file instead of copying it, making their workshop folders empty until the next update (this can be remedied by re-subscribing or if the mod is updated and Steam downloads the next update).
+* Fixed an issue where mod updates were moving the file instead of copying it, making their workshop folders empty until the next update (this can be remedied by re-subscribing, or automatically if/when the mod is updated).
 * Disable context menu animations, fixing the flickering that happens when the menu re-opens and generally speeding it up.
 
 # 1.7.1.0
