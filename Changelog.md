@@ -1,14 +1,29 @@
-# 1.7.2.0
+# 1.8.1.0
 
 ## Changes
 
-* Added a new "Open Steam Workshop Page.." option when right clicking mods that have detected workshop folders.
-* Disabled the mod backup process when copying updates over (less file space needed).
+* All mods now display their last update date in the description tooltip. This is either when the mod was last updated on the workshop, or the modified date of the mod file.
+* Swapped the "Targets" column for "Last Updated", allowing you to sort mods by when they were last updated (or when the file was modified, if not on the workshop).
+
+# 1.8.0.0
 
 ## Fixes
 
-* Fixed an issue where mod updates were moving the file instead of copying it, making their workshop folders empty until the next update (this can be remedied by re-subscribing, or automatically if/when the mod is updated).
-* Disable context menu animations, fixing the flickering that happens when the menu re-opens and generally speeding it up.
+* Fixed crashing when sorting by the Modes column.
+
+## Changes
+
+* Only mod/gift bag dependencies are shown in mod descriptions. If developer mode is enabled, dependencies for base game "mods" like Origins / GM will be shown.
+* Renamed "Debug Mode" to "Developer Mode". Developer mode now adds new context menu items when right clicking mods, including:
+ * Copy UUID to clipboard.
+ * Copy FolderName to clipboard.
+* Updated mod manager libraries.
+* Added icons to context menu items.
+
+### Workshop Tags
+
+The mod manager will now retrieve workshop tags for mods, allowing you to filter mods by tags / see those tags in the mod description tooltip.
+Found tags are cached locally, so the manager won't have to access the Steam Web API every time it checks for tags.
 
 # 1.7.1.0
 
