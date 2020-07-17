@@ -1,3 +1,15 @@
+# 1.8.2.0
+
+## Changes
+
+* Tweaked extender requirement message if the mod is Lua-only.
+
+### Preferences Window
+
+* Fix for the save button not being visible.
+* Added scrollbars to the various tabs if the content within goes beyond the window size.
+* If Game Executable Path is a directory, the mod manager will now look for EoCApp.exe within and update the path.
+
 # 1.8.1.0
 
 ## Changes
