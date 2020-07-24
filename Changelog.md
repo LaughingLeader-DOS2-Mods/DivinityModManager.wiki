@@ -1,3 +1,9 @@
+# 1.8.3.0
+
+## Changes
+
+* Added the Armor Sets gift bag mod to the "ignore list", so you don't get missing mod warnings when loading a save containing this mod.
+
 # 1.8.2.0
 
 ## Changes
