@@ -1,3 +1,20 @@
+# 1.8.4.0
+
+## Changes
+
+* Folders the mod manager looks for are now created if they do not exist (i.e. the Documents/../Mods folder etc). [#7](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/7)
+* Mods hidden by a filter now get deselected / tweaked the drag-and-drop operation to skip hidden items.
+* When saving over an existing loaded order with "Save As", that order is now updated internally in the mod manager.
+* Added an "Open Log Folder" button, for opening the script extender's log directory.
+* Mod workshop URLs are now included when exporting active mods to TSV (File -> Export Active Mods to Text File.. -> tsv file format).
+* Tweaked the "Extract Selected Mods To" command to make the last folder the start directory (rather than opening its parent folder / selecting that folder).
+* After running "Extract Selected Mods To", the chosen folder is opened automatically.
+
+### Preferences Window
+
+* Added new extender settings to the preferences tab.
+* If an extender setting is the default value and ExportDefaultExtenderSettings is false, those settings will not be written to the external json file.
+
 # 1.8.3.0
 
 ## Changes
