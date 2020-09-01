@@ -6,7 +6,7 @@
 * Mods hidden by a filter now get deselected / tweaked the drag-and-drop operation to skip hidden items.
 * When saving over an existing loaded order with "Save As", that order is now updated internally in the mod manager.
 * Added an "Open Log Folder" button, for opening the script extender's log directory.
-* Mod workshop URLs are now included when exporting active mods to TSV (File -> Export Active Mods to Text File.. -> tsv file format).
+* Mod workshop URLs are now included when exporting active mods to txt and tsv (File -> Export Active Mods to Text File.. -> text or tsv file format).
 * Tweaked the "Extract Selected Mods To" command to make the last folder the start directory (rather than opening its parent folder / selecting that folder).
 * After running "Extract Selected Mods To", the chosen folder is opened automatically.
 
