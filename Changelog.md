@@ -1,11 +1,9 @@
 # 1.8.5.1
 
 ## Load Order Fix
-Apparently the game now uses the active mod nodes in modsettings.lsx for the in-game mod order, instead of the set of nodes which was previously used for the load order (named "ModOrder"). This caused mods to be in alphabetical order in-game, since that specific set of data was never previously used for the load order.
+Apparently the game uses the active mod nodes in modsettings.lsx for the in-game mod order, instead of the set of nodes named "ModOrder". Previously the mod manager just put "ModOrder" in the correct order, causing mods to be in alphabetical order in-game. I'm not sure when it is the game decided to ignore "ModOrder" for the actual mod load order, but this may have been an issue for some time. Sorry about that!
 
-The mod manager now writes the active mod data in the same order as the load order, fixing this issue.
-
-If you had trouble with getting Divinity Unleashed to override Odinblade mods or vice versa, this should be fixed now.
+The mod manager now writes the active mod data in the same order as the load order. If you had trouble with getting mods like Divinity Unleashed to override Odinblade mods or vice versa, this should work properly now.
 
 # 1.8.4.0
 
