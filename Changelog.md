@@ -5,7 +5,7 @@ Apparently the game uses the active mod nodes in modsettings.lsx for the in-game
 
 I'm not sure when the game decided to ignore "ModOrder" for the actual mod load order, but this may have been an issue for some time. Sorry about that!
 
-The mod manager now writes the active mod data in the same order as the load order. If you had trouble with getting mods like Divinity Unleashed to override Odinblade mods or vice versa, this should work properly now.
+The mod manager now writes the active mod data in the same order as "ModOrder". If you had trouble with getting mods like Divinity Unleashed to override Odinblade mods or vice versa, this should work properly now.
 
 # 1.8.4.0
 
