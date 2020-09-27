@@ -1,7 +1,7 @@
 # 1.8.5.0
 
 ## Load Order Fix
-Apparently the game now uses the active mod nodes in modsettings.lsx for the in-game mod order, instead of the set of ModOrder nodes (which was previously used for the load order).
+Apparently the game now uses the active mod nodes in modsettings.lsx for the in-game mod order, instead of the set of ModOrder nodes which was previously used for the load order.
 
 The mod manager now writes active mods in the same load order, so this should fix load order issues.
 
