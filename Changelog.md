@@ -1,3 +1,45 @@
+# 1.8.5.1
+
+## Load Order Fix
+Apparently the game uses the active mod nodes in modsettings.lsx for the in-game mod order, instead of the set of nodes named "ModOrder". Previously the mod manager just put "ModOrder" in the correct order, causing mods to be in alphabetical order in-game. Sorry about that!
+
+The mod manager now writes the active mod data in the same order as "ModOrder". If you had trouble with getting mods like Divinity Unleashed to override Odinblade mods or vice versa, this should work properly now.
+
+# 1.8.4.0
+
+## Changes
+
+* Folders the mod manager looks for are now created if they do not exist (i.e. the Documents/../Mods folder etc). [#7](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/7)
+* Mods hidden by a filter now get deselected / tweaked the drag-and-drop operation to skip hidden items.
+* When saving over an existing loaded order with "Save As", that order is now updated internally in the mod manager.
+* Added an "Open Log Folder" button, for opening the script extender's log directory.
+* Mod workshop URLs are now included when exporting active mods to txt and tsv (File -> Export Active Mods to Text File.. -> text or tsv file format).
+* Tweaked the "Extract Selected Mods To" command to make the last folder the start directory (rather than opening its parent folder / selecting that folder).
+* After running "Extract Selected Mods To", the chosen folder is opened automatically.
+
+### Preferences Window
+
+* Added new extender settings to the preferences tab.
+* If an extender setting is the default value and ExportDefaultExtenderSettings is false, those settings will not be written to the external json file.
+
+# 1.8.3.0
+
+## Changes
+
+* Added the Armor Sets gift bag mod to the "ignore list", so you don't get missing mod warnings when loading a save containing this mod.
+
+# 1.8.2.0
+
+## Changes
+
+* Tweaked extender requirement message if the mod is Lua-only.
+
+### Preferences Window
+
+* Fix for the save button not being visible.
+* Added scrollbars to the various tabs if the content within goes beyond the window size.
+* If Game Executable Path is a directory, the mod manager will now look for EoCApp.exe within and update the path.
+
 # 1.8.1.0
 
 ## Changes
