@@ -1,3 +1,16 @@
+# 1.9.0.0
+
+## Changes
+
+* Unhardcoded DOS2 pathways to prepare for the Baldur's Gate 3 Mod Manager.
+* The Setting Window's title bar font color is now the correct theme color.
+* Updated LSLib dependency. The app is now 64-bit only, since LSLib requires it.
+* Base game mod data is now loaded quickly thanks to LSLib. This should future-proof making sure any new gift bag mods are hidden from the list, if any. Base game mod data should be up-to-date thanks to this as well.
+* Dark theme mode is now enabled by default.
+* Tweaked name column auto-sizing (added more padding to the estimated width).
+* Added an alert message if a save doesn't have a mod order.
+* Tweaked the margins in the Settings Window.
+
 # 1.8.5.1
 
 ## Load Order Fix
