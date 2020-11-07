@@ -11,6 +11,7 @@
 * Added an alert message if a save doesn't have a mod order.
 * Tweaked the margins in the Settings Window.
 * Added a new advanced tab setting for game launch parameters.
+* Log messages now display the file/function/line of code.
 
 # 1.8.5.1
 
