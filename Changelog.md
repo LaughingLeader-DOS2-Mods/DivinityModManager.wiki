@@ -1,3 +1,11 @@
+# 1.9.1.0
+
+## Changes
+
+* Set the process working directory when launching the game exe. This should allow hooks to work (DXGI.dll from the script extender for instance).
+* Added a new tools window under Tools -> Toggle Version Generator. Mod authors can use this window to generate proper version numbers for their mods.
+* Added progress messages for each mod loading stage (documents mods, editor mods, base game mods, etc).
+
 # 1.9.0.0
 
 ## Changes
