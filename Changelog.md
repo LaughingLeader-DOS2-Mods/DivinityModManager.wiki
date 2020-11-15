@@ -1,3 +1,10 @@
+# 1.9.2.0
+
+## Changes
+
+* Fixed dependency display.
+* "Ignored" dependencies will now be displayed, but will show up as always available (base game mods like Game Master, Origins, etc).
+
 # 1.9.1.0
 
 ## Changes
