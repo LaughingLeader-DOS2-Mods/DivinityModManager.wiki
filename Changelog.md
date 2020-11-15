@@ -1,3 +1,9 @@
+# 1.9.2.1
+
+## Changes
+
+* Base game mods that are "Adventure" types, like Shared, should be hidden from the campaign dropdown again.
+
 # 1.9.2.0
 
 ## Changes
