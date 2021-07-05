@@ -28,6 +28,7 @@ Various keybindings have been added for actions that previously required clickin
 
 * Tab: Switch List  
 Switches between the inactive/active mods list.
+* Enter: Move selected mod to the opposite list.
 * Shift + Arrow Keys: Select mods.
 * ALT + Arrow Keys: Move selected mods up/down the list.
 * CTRL + Arrow Keys: Move the selector up/down the list without modifying the selection.  
