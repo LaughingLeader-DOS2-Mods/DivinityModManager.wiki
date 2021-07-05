@@ -7,12 +7,12 @@ If the GM checkbox is checked, the adventure mod dropdown will let you select a 
 * Tools -> Extract Active Adventure Mod To...  
 This command will let you extract adventure mods. This won't work with Larian adventures since it would require extracting patches as well.
 * Extracting a selected mod to a folder will now open that mod's extracted folder (singular mod extracting with Tools -> Extract Selected Mods To...).
-* Workshop updates can now be refresh specifically (F6 or File -> Refresh Workshop Updates).
+* Workshop updates can now be refreshed specifically (F6 or File -> Refresh Workshop Updates).
 
 ## Fixes  
 
 * Fixed theme settings not applying to specific areas in the updates view.  
-This turned out to be a rather annoying issue with the Windows Presentation Framework, where if a list is disabled, it changes the background color to a system color.## Keyboard Shortcut & Keyboard Support Rework
+This turned out to be a rather annoying issue with the Windows Presentation Framework, where if a list is disabled, it changes the background color to a system color.
 * Fixed newly created orders not being saveable with the regular save command/button.
 * Fixed custom adventure mods showing up in the active mod list.
 * Fixed an issue where workshop mod updates split into separate paks wouldn't copy the other paks (such as `Mystics_854bb26c-938b-6a92-b77c-7e8f94f7538b.pak` and `Mystics_854bb26c-938b-6a92-b77c-7e8f94f7538b_1.pak`).
