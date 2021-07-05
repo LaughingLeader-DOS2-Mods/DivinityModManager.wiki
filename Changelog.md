@@ -1,3 +1,54 @@
+# 1.10.0.0
+
+## Changes
+
+* GM mode adventure selection support.  
+If the GM checkbox is checked, the adventure mod dropdown will let you select a GM adventure.
+* Tools -> Extract Active Adventure Mod To...  
+This command will let you extract adventure mods. This won't work with Larian adventures since it would require extracting patches as well.
+* Extracting a selected mod to a folder will now open that mod's extracted folder (singular mod extracting with Tools -> Extract Selected Mods To...).
+* Workshop updates can now be refresh specifically (F6 or File -> Refresh Workshop Updates).
+
+## Fixes  
+
+* Fixed theme settings not applying to specific areas in the updates view.  
+This turned out to be a rather annoying issue with the Windows Presentation Framework, where if a list is disabled, it changes the background color to a system color.## Keyboard Shortcut & Keyboard Support Rework
+* Fixed newly created orders not being saveable with the regular save command/button.
+* Fixed custom adventure mods showing up in the active mod list.
+* Fixed an issue where workshop mod updates split into separate paks wouldn't copy the other paks (such as `Mystics_854bb26c-938b-6a92-b77c-7e8f94f7538b.pak` and `Mystics_854bb26c-938b-6a92-b77c-7e8f94f7538b_1.pak`).
+* Fix for duplicate workshop UUID mods overriding the external workshop ID.
+  * Workshop cache updating should not use the WorkshopID instead of the mod's UUID.
+* Fix for some odd crashing after toggling the update view and dragging mods around (may not have been an issue in 1.9.2.1.).
+
+## Keyboard Shortcut & Keyboard Support Rework
+
+Various keybindings have been added for actions that previously required clicking. A new keybinding menu is available as well.
+
+### Notable Keybindings
+
+* Tab: Switch List  
+Switches between the inactive/active mods list.
+* Shift + Arrow Keys: Select mods.
+* ALT + Arrow Keys: Move selected mods up/down the list.
+* CTRL + Arrow Keys: Move the selector up/down the list without modifying the selection.  
+Combining this shortcut with SHIFT will allow you to select different groups of mods with just the keyboard, without selecting everything inbetween these groups.
+* CTRL + Shift + Arrow Keys: Hold shift when you want to select mods while moving the selector with the arrow keys.
+* CTRL + Home: Speak active order. If a screen reader is enabled, this should list the mods in the active order.
+
+Other keybindings can be viewed and modified under Settings -> Open Keyboard Shortcuts.
+
+## Screen Reader Support
+
+The UI has been overhauled to support screen readers. Selected mods should read out more useful information, and together with all the new keybindings, should allow using the mod manager without needing to use the mouse.
+
+This is still a work-in-progress as I continue to test things.
+
+# 1.9.2.1
+
+## Changes
+
+* Base game mods that are "Adventure" types, like Shared, should be hidden from the campaign dropdown again.
+
 # 1.9.2.1
 
 ## Changes
