@@ -1,3 +1,9 @@
+# 1.10.0.1
+
+## Changes
+
+* Truly fixed the update view background color issues. Probably.  
+
 # 1.10.0.0
 
 ## Changes
