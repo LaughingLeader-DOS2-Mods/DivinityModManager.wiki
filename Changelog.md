@@ -8,8 +8,8 @@
 
 ## Fixes  
 
-* Fixed the "Download Extender" button not working (#12).
-* Fixed startup issue when no GMCampaigns folder is available (#13).
+* Fixed the "Download Extender" button not working ([#12](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/12)).
+* Fixed startup issue when no GMCampaigns folder is available ([#13](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/13)).
 
 # 1.10.0.1
 
