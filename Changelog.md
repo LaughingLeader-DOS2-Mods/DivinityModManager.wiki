@@ -1,3 +1,16 @@
+# 1.10.1.0
+
+## Changes  
+
+* Implemented a custom updates window that can render markdown (and this changelog, but you won't see that until after this update).
+* The name column is no longer auto-resized in the active mods list if you've manually resized it.
+* The Extender Settings tab is now always visible, even if the extender isn't installed.
+
+## Fixes  
+
+* Fixed the "Download Extender" button not working (#12).
+* Fixed startup issue when no GMCampaigns folder is available (#13).
+
 # 1.10.0.1
 
 ## Changes
