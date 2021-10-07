@@ -1,3 +1,10 @@
+# 1.10.3.0
+
+## Changes  
+
+* Fixed extender settings being duplicated in the preferences window.
+* Made CTRL + S work in the preferences window. In the extender tab, it exports the extender json as well.
+
 # 1.10.2.0
 
 ## Changes  
