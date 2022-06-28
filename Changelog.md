@@ -5,7 +5,7 @@
 * Fixed an issue with paks ending in an underscore + number being treated as partial paks (ex. MyMod_2022.pak).
 * Tweaked mod tooltips to always show on hover, even if the mod has no description.
 * Mods can now be "imported" by file (.pak), which essentially just copies them to the documents mods folder.
-* Fixed line breaks in tooltips being displayed as "&#x0a;".
+* Fixed line breaks in tooltips being displayed as `&#x0a;`.
 * Disabled the first mod in the active mod list always being selected. This was initially done so you could easily nagivate around with a keyboard, but simply pressing tab will shift focus to a list, and allow arrow key navigation.  
   * Pressing the up or down arrow keys, when no mods are selected, will select the first item in the active list.
 
