@@ -7,7 +7,7 @@
 * Mods can now be "imported" by file (.pak), which essentially just copies them to the documents mods folder.
 * Fixed line breaks in certain settings tooltips being displayed as `&#x0a;`.
 * Disabled the first mod in the active mod list always being selected. This was initially done so you could easily nagivate with a keyboard, but simply pressing tab (or left/right) will shift focus to a list, and allow arrow key navigation.  
-  * Pressing the up or down arrow keys, when no mods are selected, will select the first item in the active list.
+  * Pressing the up or down arrow keys, when no mods are selected, will now select the first item in the active list.
 
 # 1.10.3.0
 
