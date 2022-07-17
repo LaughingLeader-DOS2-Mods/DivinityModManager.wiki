@@ -1,3 +1,11 @@
+# 1.10.5.1
+
+## Changes  
+
+* Fixed the Go -> Open Game Folder command not working.
+* Extender version tooltips for mods now display the currently installed version.
+* Mods that override builtin directories directly will now have an orange-red color, and display the builtin mods they override in their tooltip. This is to make it easier to identify mods whose overrides will always be active as long as they exist in the Mods folder, even if the mod itself isn't enabled.
+
 # 1.10.5.0
 
 ## Changes  
