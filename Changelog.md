@@ -1,3 +1,11 @@
+# 1.10.5.0
+
+## Changes  
+
+* Fixed an issue with finding steam library folders when looking for the game installation directory.
+* Updated current extender version check folder (`AppData\Local\DOS2ScriptExtender` now, as of extender v56). The mod manager looks for the extender here, to find to latest version installed, since the updater itself can differ.
+* If the latest extender updater DXGI.dll is found (version 3.0.0.0), the "installed" version of the extender is now assumed to be version 56.
+
 # 1.10.4.0
 
 ## Changes  
