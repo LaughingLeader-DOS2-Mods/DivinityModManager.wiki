@@ -1,3 +1,15 @@
+# 1.10.6.0
+
+## Changes  
+
+* Added support for importing load orders from the `File -> Export Order to Text File...` command output (.json, .tsv, and .txt files).
+* Added the ability to delete mod files. This will allow you to delete mods in your workshop folder as well. Deleted files are moved to the Recycle Bin by default, unless "Permanent" is checked when deleting.
+* The unsaved load order is now preserved when refreshing.
+* Fixed the .zip type not being visible in the "All formats" file type dropdown.
+* Fixed importing load order json files from exported load order .zips.
+* Fixed the up/down control color in dark mode.
+* Added additional developer options to the Extender preferences tab.
+
 # 1.10.5.1
 
 ## Changes  
