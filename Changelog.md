@@ -1,3 +1,11 @@
+# 1.10.6.1
+
+## Changes  
+
+* Fixed mods not loading if an error occurs when parsing one.
+* Added a preferences option for saving/restoring window settings. If this is enabled, the position, screen, and whether the window is maximized will be saved automatically, and restored when opening the mod manager.
+* Added an experimental preferences option for overriding the default `Larian Studios\Divinity Original Sin 2` Documents folder ("Documents Path Override"). This is intended for situations where you want to use a different folder for the `Users\LaughingLeader\Documents\Larian Studios\Divinity Original Sin 2 Definitive Edition` path, or in future cases where it may fail to find that path by default. Note that this won't change where the actual game loads mods from.
+
 # 1.10.6.0
 
 ## Changes  
